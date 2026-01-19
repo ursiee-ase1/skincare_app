@@ -37,7 +37,8 @@ INSTALLED_APPS = [
     "django.contrib.sessions",
     "django.contrib.messages",
     "django.contrib.staticfiles",
-    "skincare_app" #skincare app
+    "accounts", "cart", "orders", #apps in skincare_project
+    "payments", "products", "analytics" #apps in skincare_project
 ]
 
 MIDDLEWARE = [
